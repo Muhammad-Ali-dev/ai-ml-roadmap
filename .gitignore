@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.local
+*.key
+kaggle.json
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data & large artifacts
+*.parquet
+*.h5
+*.pt
+*.pth
+*.onnx
+*.zip
+data/raw/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
