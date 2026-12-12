@@ -23,6 +23,8 @@ __pycache__/
 *.pt
 *.pth
 *.onnx
+*.joblib
+*.pkl
 *.zip
 data/raw/
 

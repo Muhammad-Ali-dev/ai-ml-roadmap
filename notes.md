@@ -60,6 +60,49 @@
 
 ---
 
+## Week 2 — Data Visualization & EDA (Matplotlib & Seaborn)
+
+### Progress Tracker
+- [ ] Line, bar, histogram, scatter, and subplot layouts in Matplotlib
+- [ ] Statistical charts in Seaborn (`histplot`, `boxplot`, `heatmap`)
+- [ ] 5-step EDA checklist (inspect -> nulls -> IQR outliers -> features -> insights)
+- [ ] Complete `02_eda_mini_project.ipynb` and summarize findings
+- [ ] Download 1 real Kaggle CSV and run the same 5-step EDA on it
+
+**My Week 2 Notes:**
+- 
+
+---
+
+## Week 3 — Machine Learning Foundations (Scikit-Learn)
+
+### Progress Tracker
+- [ ] Train/test split & avoiding data leakage with `Pipeline` + `ColumnTransformer`
+- [ ] Linear Regression & metrics: MAE, RMSE, $R^2$
+- [ ] Logistic Regression & metrics: Confusion Matrix, Precision, Recall, F1
+- [ ] Decision Trees & recognizing overfitting vs underfitting (`max_depth`)
+- [ ] Random Forests, K-Fold Cross-Validation & `GridSearchCV`
+- [ ] Save & reload a trained model with `joblib`
+
+**My Week 3 Notes:**
+- 
+
+---
+
+## Week 4 — LLM Engineering & Mini-RAG Capstone
+
+### Progress Tracker
+- [ ] Call Ollama (`llama3.2`), Gemini API, and Groq API from Python
+- [ ] Prompting: system instructions, temperature, few-shot examples
+- [ ] Structured JSON extraction from unstructured text into Pandas
+- [ ] Build & test local Mini-RAG over `notes.md` + `README.md` (chunk -> TF-IDF -> cosine similarity -> grounded prompt)
+- [ ] Pick and ship 1 Month 1 Capstone project to GitHub
+
+**My Week 4 Notes:**
+- 
+
+---
+
 ## Daily Study Log
 
 ### Day 1
